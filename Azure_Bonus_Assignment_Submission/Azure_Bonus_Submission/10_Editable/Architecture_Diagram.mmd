@@ -1,0 +1,27 @@
+flowchart TB
+ U[Internet users] -->|HTTP TCP 80| IP
+ A[Administrator] -->|SSH TCP 22 from one /32| IP
+ subgraph RG[rg-spin-wheel-bonus • Belgium Central]
+ IP[Standard IP 74.152.51.9]
+ subgraph VN[vnet-spin-wheel • 10.10.0.0/16]
+ subgraph PUB[subnet-public • 10.10.1.0/24]
+ IP --> N[NIC and NSG • deny remaining inbound]
+ N --> V[Ubuntu 24.04 • vm-spin-wheel]
+ V --> D[Docker • Gunicorn]
+ D --> W[Spin the Wheel • Flask]
+ W --> Q[SQLite /data/wheel.db]
+ V --> I[System-assigned managed identity]
+ end
+ P[subnet-private • 10.10.2.0/24 • empty • no default outbound]
+ end
+ Q -->|Bind mount| M[Managed disk • /mnt/wheel-data]
+ M -->|Offline snapshot| S[snapshot-spin-wheel-data]
+ S --> R[Restored disk • LUN 1 • detached after comparison]
+ subgraph B[Storage Account • Standard LRS]
+ C[Private container wheel-exports]
+ end
+ I --> RB[Azure RBAC • Storage Blob Data Reader]
+ RB -->|Read only| C
+ end
+ A -->|CLI upload CSV| C
+ C -->|Short-lived HTTPS read SAS| X[Download client]

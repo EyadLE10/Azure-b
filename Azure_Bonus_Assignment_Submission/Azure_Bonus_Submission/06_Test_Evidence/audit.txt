@@ -1,0 +1,49 @@
+Plan                Status
+------------------  --------
+Azure for Students  Enabled
+Group                Region          State
+-------------------  --------------  ---------
+rg-spin-wheel-bonus  belgiumcentral  Succeeded
+VM             Size               Image    Region          IP           Identity        State
+-------------  -----------------  -------  --------------  -----------  --------------  ----------
+vm-spin-wheel  Standard_B2ats_v2  server   belgiumcentral  74.152.51.9  SystemAssigned  VM running
+VNet             CIDR
+---------------  ------------
+vnet-spin-wheel  10.10.0.0/16
+Subnet          Prefix        Outbound
+--------------  ------------  ----------
+subnet-public   10.10.1.0/24  False
+subnet-private  10.10.2.0/24  False
+Disk                  LUN
+--------------------  -----
+disk-spin-wheel-data  0
+Disk                      SKU              Status
+------------------------  ---------------  ----------
+disk-spin-wheel-data      StandardSSD_LRS  Attached
+disk-spin-wheel-os        StandardSSD_LRS  Attached
+disk-spin-wheel-restored  StandardSSD_LRS  Unattached
+Snapshot                  Status
+------------------------  ---------
+snapshot-spin-wheel-data  Succeeded
+Account              SKU           TLS     HTTPS    Anonymous
+-------------------  ------------  ------  -------  -----------
+wheeleea9be9106c54e  Standard_LRS  TLS1_2  True     False
+Container      Access
+-------------  --------
+wheel-exports  None
+Role                      Principal
+------------------------  ----------------
+Storage Blob Data Reader  ServicePrincipal
+Storage Blob Data Reader  User
+Resource                  Kind                                     Project
+------------------------  ---------------------------------------  --------------------
+vnet-spin-wheel           Microsoft.Network/virtualNetworks        AzureBonusAssignment
+nsg-spin-wheel            Microsoft.Network/networkSecurityGroups  AzureBonusAssignment
+wheeleea9be9106c54e       Microsoft.Storage/storageAccounts        AzureBonusAssignment
+pip-spin-wheel            Microsoft.Network/publicIPAddresses      AzureBonusAssignment
+nic-spin-wheel            Microsoft.Network/networkInterfaces      AzureBonusAssignment
+vm-spin-wheel             Microsoft.Compute/virtualMachines        AzureBonusAssignment
+disk-spin-wheel-os        Microsoft.Compute/disks                  AzureBonusAssignment
+disk-spin-wheel-data      Microsoft.Compute/disks                  AzureBonusAssignment
+snapshot-spin-wheel-data  Microsoft.Compute/snapshots              AzureBonusAssignment
+disk-spin-wheel-restored  Microsoft.Compute/disks                  AzureBonusAssignment

@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spin the Wheel</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1190px;padding:24px;background:#f4f4fc;color:#232044;font:16px Segoe UI,sans-serif}
+header,section,form,.row{display:flex;align-items:center;gap:9px}header,section{justify-content:space-between}h1{letter-spacing:-1.5px;font-size:clamp(23px,4vw,34px)}header span{background:#d9faea;color:#176049;padding:7px 13px;border-radius:30px;font-size:14px}
+main{display:grid;grid-template-columns:1.55fr 1fr;gap:22px}article{background:white;border:1px solid #e4e2f6;border-radius:25px;padding:24px;margin-bottom:18px;box-shadow:0 8px 25px #28155608}
+#stage{text-align:center;background:radial-gradient(#473499,#20194a);color:white;align-self:start}
+canvas{width:100%;display:block;transition:transform 3.6s cubic-bezier(.14,.67,.13,1)}
+figure{position:relative;margin:12px auto 0;width:min(100%,530px)}figure:after{content:"";position:absolute;left:calc(50% - 17px);top:-5px;border:17px solid transparent;border-top:38px solid white;filter:drop-shadow(0 4px 3px #20194366)}
+button,input,label,a{font:inherit;border:0;border-radius:11px;padding:10px;background:#f3f1fd;color:#5843bb;cursor:pointer;text-decoration:none;font-weight:600}
+input{width:0;flex:1;color:inherit;background:white;border:1px solid #dedbef;cursor:text}
+button:hover,a:hover,label:hover{filter:brightness(.94)}button:disabled{opacity:.55}
+#spin{background:#ffdf69;color:#211947;width:75%;padding:14px;font-size:21px;border-radius:40px}
+h2{font-size:20px;margin:6px 0}output{display:block;font-size:24px;font-weight:bold;margin:14px;overflow-wrap:anywhere}
+.row{margin:7px 0}.row input{border-color:transparent;font-weight:500}.row input:focus,.row input:hover{border-color:#ddd}
+i{width:14px;height:14px;border-radius:50%}small{color:#756e90}form{margin:15px 0}#log{max-height:235px;overflow:auto}#log section{padding:12px 0;border-bottom:1px solid #eee;overflow-wrap:anywhere}#error{color:#b63444}
+@media(max-width:800px){main{display:block}body{padding:10px}article{padding:15px}}
+</style>
+<header><h1>Spin the Wheel</h1><span id="status">Connecting</span></header>
+<main><article id="stage"><figure><canvas width="1100" height="1100"></canvas></figure>
+<output aria-live="polite">Ready to spin?</output><button id="spin">Spin the wheel ↻</button></article>
+<div><article><section><h2>Options <small id="count"></small></h2><label>Import<input type="file" hidden accept=".csv,.txt"></label><button id="clear">Clear</button></section>
+<form><input required maxlength="24" placeholder="Add an option" aria-label="New option"><button>＋ Add</button></form>
+<small>Edit a name and press Enter to save.</small><div id="list"></div><div id="error" role="alert"></div></article>
+<article><section><h2>History</h2><a href="/export">CSV ↓</a><button id="reset">Reset</button></section><div id="log"></div></article></div></main>
+<script src="/static/ui.js"></script></html>

@@ -1,0 +1,14 @@
+
+name                     tagged
+----                     ------
+vnet-spin-wheel            True
+nsg-spin-wheel             True
+wheeleea9be9106c54e        True
+pip-spin-wheel             True
+nic-spin-wheel             True
+vm-spin-wheel              True
+disk-spin-wheel-os         True
+disk-spin-wheel-data       True
+snapshot-spin-wheel-data   True
+disk-spin-wheel-restored   True
+

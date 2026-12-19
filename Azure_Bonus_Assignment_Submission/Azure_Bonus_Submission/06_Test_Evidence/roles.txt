@@ -1,0 +1,4 @@
+Role
+------------------------
+Storage Blob Data Reader
+Storage Blob Data Reader

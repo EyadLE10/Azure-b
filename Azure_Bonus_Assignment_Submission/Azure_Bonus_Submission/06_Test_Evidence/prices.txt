@@ -1,0 +1,13 @@
+Premium Page Blob LRS Snapshots 0.145 1 GB/Month
+Standard HDD Managed Disks LRS Snapshots 0.05 1 GB/Month
+Premium SSD Managed Disks LRS Snapshots 0.145 1 GB/Month
+Standard SSD Managed Disks E4 LRS Disk Operations 0.002 10K
+Standard SSD Managed Disks E1 LRS Disk 0.3 1/Month
+Standard SSD Managed Disks E4 LRS Disk 2.4 1/Month
+Standard SSD Managed Disks E4 LRS Disk Mount 0.337339 1/Month
+Standard SSD Managed Disks E1 LRS Disk Mount 0.038988 1/Month
+IP Addresses Basic IPv4 Static Public IP 0.0036 1 Hour
+IP Addresses Standard IPv4 Static Public IP 0.005 1 Hour
+IP Addresses Global IPv4 Static Public IP 0.01 1 Hour
+IP Addresses Basic IPv4 Dynamic Public IP 0.004 1 Hour
+Virtual Machines Basv2 Series B2ats v2 0.0108 1 Hour

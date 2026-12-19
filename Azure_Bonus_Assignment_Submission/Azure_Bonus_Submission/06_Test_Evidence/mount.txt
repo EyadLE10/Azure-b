@@ -1,0 +1,18 @@
+NAME SIZE TYPE MOUNTPOINTS FSTYPE
+sdb    4G disk             
+Discarding device blocks:       0/1048576               done                            
+Creating filesystem with 1048576 4k blocks and 262144 inodes
+Filesystem UUID: 9967450c-d0e1-4e34-a9da-1641cc6b1706
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376, 294912, 819200, 884736
+
+Allocating group tables:  0/32     done                            
+Writing inode tables:  0/32     done                            
+Creating journal (16384 blocks): done
+Writing superblocks and filesystem accounting information:  0/32     done
+
+TARGET          SOURCE   FSTYPE OPTIONS
+/mnt/wheel-data /dev/sdb ext4   rw,nosuid,nodev,relatime
+Setting up ubuntu-fan (0.12.16+24.04.1) ...
+Created symlink /etc/systemd/system/multi-user.target.wants/ubuntu-fan.service → /usr/lib/systemd/system/ubuntu-fan.service.
+

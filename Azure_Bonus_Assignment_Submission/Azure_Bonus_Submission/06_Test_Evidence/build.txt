@@ -1,0 +1,12 @@
+ wheel  Built
+ Network wheeladmin_default  Creating
+ Network wheeladmin_default  Created
+ Container wheeladmin-wheel-1  Creating
+ Container wheeladmin-wheel-1  Created
+ Container wheeladmin-wheel-1  Starting
+ Container wheeladmin-wheel-1  Started
+ Container wheeladmin-wheel-1  Waiting
+ Container wheeladmin-wheel-1  Healthy
+NAME                 IMAGE              COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+wheeladmin-wheel-1   wheeladmin-wheel   "gunicorn -b 0.0.0.0…"   wheel     12 seconds ago   Up 10 seconds (healthy)   0.0.0.0:80->8000/tcp, [::]:80->8000/tcp
+{"ok":true}

@@ -1,0 +1,11 @@
+services:
+  wheel:
+    build: .
+    restart: unless-stopped
+    ports: ["80:8000"]
+    volumes:
+      - type: bind
+        source: /mnt/wheel-data
+        target: /data
+        bind:
+          create_host_path: false

@@ -1,0 +1,2 @@
+GET history.csv 200 4e0d07bfa531529ce3241914c339379acc4d34b585c748a91dd69c881571c4d1
+PUT denied-test.csv 403 AuthorizationPermissionMismatch

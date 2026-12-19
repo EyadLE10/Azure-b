@@ -1,0 +1,14 @@
+
+name                                               priority direction access sourceAddressPrefix destinationPortRange
+----                                               -------- --------- ------ ------------------- --------------------
+securityRules/SSH                                       100 Inbound   Allow  ADMIN-IP/32  22-22
+securityRules/Web                                       110 Inbound   Allow  Internet            80-80
+securityRules/BlockOthers                               120 Inbound   Deny   0.0.0.0/0           0-65535
+defaultSecurityRules/AllowVnetInBound                 65000 Inbound   Allow  VirtualNetwork      0-65535
+defaultSecurityRules/AllowAzureLoadBalancerInBound    65001 Inbound   Allow  AzureLoadBalancer   0-65535
+defaultSecurityRules/DenyAllInBound                   65500 Inbound   Deny   0.0.0.0/0           0-65535
+defaultSecurityRules/AllowVnetOutBound                65000 Outbound  Allow  VirtualNetwork      0-65535
+defaultSecurityRules/AllowInternetOutBound            65001 Outbound  Allow  0.0.0.0/0           0-65535
+defaultSecurityRules/DenyAllOutBound                  65500 Outbound  Deny   0.0.0.0/0           0-65535
+
+

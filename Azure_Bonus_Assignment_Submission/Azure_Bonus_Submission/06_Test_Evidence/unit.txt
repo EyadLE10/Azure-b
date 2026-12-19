@@ -1,0 +1,10 @@
+test_clear (__main__.Validation.test_clear) ... ok
+test_export_reset (__main__.Validation.test_export_reset) ... ok
+test_reject (__main__.Validation.test_reject) ... ok
+test_sql_and_html (__main__.Validation.test_sql_and_html) ... ok
+test_stale (__main__.Validation.test_stale) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 3.747s
+
+OK

@@ -1,0 +1,3 @@
+Name           State
+-------------  --------------
+vm-spin-wheel  VM deallocated

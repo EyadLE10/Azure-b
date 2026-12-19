@@ -1,0 +1,51 @@
+Environment,Timestamp,Test,Expected,Observed,Status,Evidence
+Local,2026-12-19T18:16:00.064531+00:00,homepage 1,HTTP success,HTTP success,PASS,local.txt
+Local,2026-12-19T18:16:00.428382+00:00,health 1,ok true,ok true,PASS,local.txt
+Local,2026-12-19T18:16:00.590954+00:00,defaults 1,Six original names,Six original names,PASS,local.txt
+Local,2026-12-19T18:16:00.789999+00:00,add 1,Swim appended,Swim appended,PASS,local.txt
+Local,2026-12-19T18:16:00.919261+00:00,edit 1,Run replaces Swim,Run replaces Swim,PASS,local.txt
+Local,2026-12-19T18:16:01.178987+00:00,delete 1,Six remain,Six remain,PASS,local.txt
+Local,2026-12-19T18:16:01.342203+00:00,import 1,Coffee and Music appended,Coffee and Music appended,PASS,local.txt
+Local,2026-12-19T18:16:01.376148+00:00,blank 1,HTTP 400,HTTP 400,PASS,local.txt
+Local,2026-12-19T18:16:01.476591+00:00,lock 1,Disabled and HTTP 409,Disabled and HTTP 409,PASS,local.txt
+Local,2026-12-19T18:16:05.461808+00:00,pointer 1,Pointer equals label,Pointer equals label,PASS,local.txt
+Local,2026-12-19T18:16:05.468512+00:00,history 1,Latest row equals label,Latest row equals label,PASS,local.txt
+Local,2026-12-19T18:16:05.564005+00:00,lock 2,Disabled and HTTP 409,Disabled and HTTP 409,PASS,local.txt
+Local,2026-12-19T18:16:09.551362+00:00,pointer 2,Pointer equals label,Pointer equals label,PASS,local.txt
+Local,2026-12-19T18:16:09.558521+00:00,history 2,Latest row equals label,Latest row equals label,PASS,local.txt
+Local,2026-12-19T18:16:09.579429+00:00,CSV 1,Export contains winner,Export contains winner,PASS,local.txt
+Local,2026-12-19T18:16:10.350523+00:00,refresh 1,Eight options and two results,Eight options and two results,PASS,local.txt
+Local,2026-12-19T18:16:10.391489+00:00,mobile 1,No overflow at 390 px,No overflow at 390 px,PASS,local.txt
+Local,2026-12-19T20:16:28.4249104+02:00,restart,Exact state match,Same 8 choices and 2 results,PASS,persistence.txt
+Local,2026-12-19T20:16:31.7606276+02:00,recreation,Exact state match,Same 8 choices and 2 results,PASS,persistence.txt
+Azure,2026-12-19T18:37:38.011257+00:00,homepage 1,HTTP success,HTTP success,PASS,browser.txt
+Azure,2026-12-19T18:37:38.270043+00:00,health 1,ok true,ok true,PASS,browser.txt
+Azure,2026-12-19T18:37:38.422154+00:00,defaults 1,Six original names,Six original names,PASS,browser.txt
+Azure,2026-12-19T18:37:38.751752+00:00,add 1,Swim appended,Swim appended,PASS,browser.txt
+Azure,2026-12-19T18:37:39.116526+00:00,edit 1,Run replaces Swim,Run replaces Swim,PASS,browser.txt
+Azure,2026-12-19T18:37:39.432754+00:00,delete 1,Six remain,Six remain,PASS,browser.txt
+Azure,2026-12-19T18:37:39.731412+00:00,import 1,Coffee and Music appended,Coffee and Music appended,PASS,browser.txt
+Azure,2026-12-19T18:37:39.952278+00:00,blank 1,HTTP 400,HTTP 400,PASS,browser.txt
+Azure,2026-12-19T18:37:40.261604+00:00,lock 1,Disabled and HTTP 409,Disabled and HTTP 409,PASS,browser.txt
+Azure,2026-12-19T18:37:44.026605+00:00,pointer 1,Pointer equals label,Pointer equals label,PASS,browser.txt
+Azure,2026-12-19T18:37:44.035103+00:00,history 1,Latest row equals label,Latest row equals label,PASS,browser.txt
+Azure,2026-12-19T18:37:44.330107+00:00,lock 2,Disabled and HTTP 409,Disabled and HTTP 409,PASS,browser.txt
+Azure,2026-12-19T18:37:48.056945+00:00,pointer 2,Pointer equals label,Pointer equals label,PASS,browser.txt
+Azure,2026-12-19T18:37:48.061108+00:00,history 2,Latest row equals label,Latest row equals label,PASS,browser.txt
+Azure,2026-12-19T18:37:48.262671+00:00,CSV 1,Export contains winner,Export contains winner,PASS,browser.txt
+Azure,2026-12-19T18:37:49.358058+00:00,refresh 1,Eight options and two results,Eight options and two results,PASS,browser.txt
+Azure,2026-12-19T18:37:49.412793+00:00,mobile 1,No overflow at 390 px,No overflow at 390 px,PASS,browser.txt
+Azure,2026-12-19T20:39:05.0217386+02:00,restart,Exact state match,Same 8 choices and 2 results,PASS,recovery.txt
+Azure,2026-12-19T20:39:21.7236915+02:00,recreation,Exact state match,Same 8 choices and 2 results,PASS,recovery.txt
+Azure,2026-12-19T20:40:36.2538387+02:00,snapshot recovery,Exact state match,"SHA-256, rows and integrity matched",PASS,recovery.txt
+Local,2026-12-19T18:19:12.012164+00:00 (log time),test_clear,Unit assertions satisfied,ok,PASS,unit.txt
+Local,2026-12-19T18:19:12.012164+00:00 (log time),test_export_reset,Unit assertions satisfied,ok,PASS,unit.txt
+Local,2026-12-19T18:19:12.012164+00:00 (log time),test_reject,Unit assertions satisfied,ok,PASS,unit.txt
+Local,2026-12-19T18:19:12.012164+00:00 (log time),test_sql_and_html,Unit assertions satisfied,ok,PASS,unit.txt
+Local,2026-12-19T18:19:12.012164+00:00 (log time),test_stale,Unit assertions satisfied,ok,PASS,unit.txt
+Azure,2026-12-19T18:43:05.695575+00:00 (log time),CSV round trip,SHA-256 identical,Matching files,PASS,blob-final.txt
+Azure,2026-12-19T18:40:49.4288243Z,anonymous,HTTP 409,HTTP 409,PASS,blob-final.txt
+Azure,2026-12-19T18:40:55.2714175Z,valid,HTTP 200,HTTP 200,PASS,blob-final.txt
+Azure,2026-12-19T18:43:05.6957698Z,expired,HTTP 403,HTTP 403,PASS,blob-final.txt
+Azure,2026-12-19T18:40:26.874776+00:00 (log time),Managed identity GET,HTTP 200,GET history.csv 200 4e0d07bfa531529ce3241914c339379acc4d34b585c748a91dd69c881571c4d1,PASS,identity.txt
+Azure,2026-12-19T18:40:26.874776+00:00 (log time),Managed identity PUT,HTTP 403,PUT denied-test.csv 403 AuthorizationPermissionMismatch,PASS,identity.txt
